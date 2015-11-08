@@ -1,6 +1,6 @@
 Welcome to the streambox wiki!
 
-Featues Request:
+Featues Request / usestories:
 
 ##### manage tags
 1. Associate tags with track.
@@ -11,4 +11,9 @@ Featues Request:
 2. Find track (by name, artistname, filename | ordered by scope | scope: current playlist, all music).
 3. Find tag aka playlist (by name).
 
-##### 
+##### bind other music source sevices
+1. google drive
+2. mego.co.nz
+
+##### streambox subscription
+1. add additional stream feeds which is able to by subscribed by user (i.e. Armin's ASOT weekly episodes)
