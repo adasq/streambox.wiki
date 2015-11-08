@@ -3,7 +3,7 @@ Welcome to the streambox wiki!
 Featues Request:
 
 ##### manage tags
-1. CRUD tags for track.
+1. Associate tags with track.
 
 ##### Press '@' key to find action by name. Available actions:
 1. Playlist flow (random, repeat, one by one). 
