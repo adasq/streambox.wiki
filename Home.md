@@ -16,4 +16,4 @@ Featues Request / usestories:
 2. mego.co.nz
 
 ##### streambox subscription
-1. add additional stream feeds which is able to by subscribed by user (i.e. Armin's ASOT weekly episodes)
+1. add additional stream feeds which are able to by subscribed by user (i.e. Armin's ASOT weekly episodes)
